@@ -1,4 +1,14 @@
-Welcome to the u1816pythonexample wiki!
+Welcome to the u1816pythonexample.
+
+#Tim Fairfield Keysight  Oct 17 2022
+#tested with python 3.8.3
+#('32bit', 'WindowsPE')
+<p># make sure you are using 32 bit Python and that pythonnet is installed i.e pip install pythonnet</p>
+#if either of these are not met you will get a missing clr reference
+****# ## ### ****
+#dependencies  32 bit python, pythonnet
+#this was tested with a single U1816E switch box you can run more than 1 just use the instrument list and tease out the model and serial number pairs for each
+
 
 
 
