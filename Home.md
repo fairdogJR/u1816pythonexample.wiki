@@ -16,13 +16,13 @@ https://www.keysight.com/ca/en/support/U1816E/usb-coaxial-switch-dc-to-50-ghz-du
 https://www.keysight.com/ca/en/product/U1816E/usb-coaxial-switch-dc-to-50-ghz-dual-sp6t.html )
 
 
-One of my customers also tested with 64 bit dll with success. 
+Also tested with 64-bit dll with success. 
 
-If you want to use the 64 bit dll you will find it in "C:\Program Files (x86)\Keysight\U1816x\Dll", after you have installed the soft front panel:
+If you want to use the 64-bit dll you will find it in "C:\Program Files (x86)\Keysight\U1816x\Dll", after you have installed the soft front panel:
 
-HOWEVER: One VERY important thing is the default directory "C:\Program Files (x86)\Keysight\U1816x\Dll" for the software will not work with python (DLL wont be found). because windows security restricts access , the Newer win 10 release does not allow user apps to access this space for some reason. When you move the dll to a user-created directory then the problem goes away
+HOWEVER: One VERY important thing is the default directory "C:\Program Files (x86)\Keysight\U1816x\Dll" for the software will not work with python (DLL won't be found). because windows security restricts access, the Newer win 10 release does not allow user apps to access this space for some reason. When you move the dll to a user-created directory then the problem goes away
 
-Manual for this is here and there is a software section near the end of the manual https://www.keysight.com/ca/en/assets/9018-03932/user-manuals/9018-03932.pdf
+The Manual for this is here and there is a software section near the end of the manual https://www.keysight.com/ca/en/assets/9018-03932/user-manuals/9018-03932.pdf
 
 
 
